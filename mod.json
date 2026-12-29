@@ -1,6 +1,6 @@
 {
  "format": 1,
- "name": "Test pack",
+ "name": "",
  "author": "",
  "files": [
   {
@@ -161,51 +161,75 @@
   },
   {
    "slot": "laser/pyre",
-   "file": "laser/pyre.png"
+   "file": "laser/pyre.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/pyre_t2",
-   "file": "laser/pyre_t2.png"
+   "file": "laser/pyre_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/siphon",
-   "file": "laser/siphon.png"
+   "file": "laser/siphon.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/siphon_t2",
-   "file": "laser/siphon_t2.png"
+   "file": "laser/siphon_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x1",
-   "file": "laser/x1.png"
+   "file": "laser/x1.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x1_t2",
-   "file": "laser/x1_t2.png"
+   "file": "laser/x1_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x2",
-   "file": "laser/x2.png"
+   "file": "laser/x2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x2_t2",
-   "file": "laser/x2_t2.png"
+   "file": "laser/x2_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x3",
-   "file": "laser/x3.png"
+   "file": "laser/x3.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x3_t2",
-   "file": "laser/x3_t2.png"
+   "file": "laser/x3_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x4",
-   "file": "laser/x4.png"
+   "file": "laser/x4.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser/x4_t2",
-   "file": "laser/x4_t2.png"
+   "file": "laser/x4_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/pyre",
@@ -258,12 +282,44 @@
   {
    "slot": "ship/AtlasBlade",
    "file": "ship/AtlasBlade/{0}.png",
-   "frames": 36,
-   "start": 0,
+   "frames": 32,
+   "start": 270,
    "clockwise": false,
    "tilt": 45,
-   "guns": [],
-   "engines": []
+   "guns": [
+    {
+     "x": 46.35,
+     "y": 40.17,
+     "z": 1.11
+    },
+    {
+     "x": 46.35,
+     "y": -40.17,
+     "z": 1.11
+    },
+    {
+     "x": -22.35,
+     "y": -21.63,
+     "z": 5.05
+    },
+    {
+     "x": -22.35,
+     "y": 21.63,
+     "z": 5.05
+    },
+    {
+     "x": 22.58,
+     "y": -1.19,
+     "z": -2.03
+    }
+   ],
+   "engines": [
+    {
+     "x": -67.04,
+     "y": -0.07,
+     "z": 4.03
+    }
+   ]
   },
   {
    "slot": "ship/AtlasWard",
@@ -297,39 +353,39 @@
   },
   {
    "slot": "effect/Nova",
-   "file": "effect/Nova/{0}.png",
-   "frames": 40,
-   "first": 0,
-   "seconds": 0.0,
-   "fps": 0.0,
-   "scale": 1.0
+   "file": "effect/Nova/{0}.webp",
+   "frames": 213,
+   "first": 1,
+   "seconds": 0,
+   "fps": 0,
+   "scale": 1
   },
   {
    "slot": "effect/Surge",
    "file": "effect/Surge/{0}.png",
-   "frames": 16,
+   "frames": 73,
    "first": 0,
-   "seconds": 0.0,
-   "fps": 0.0,
-   "scale": 1.0
+   "seconds": 2.4,
+   "fps": 0,
+   "scale": 1
   },
   {
    "slot": "effect/Shell",
-   "file": "effect/Shell/{0}.png",
-   "frames": 40,
-   "first": 0,
-   "seconds": 0.0,
-   "fps": 0.0,
-   "scale": 1.0
+   "file": "effect/Shell/{0}.webp",
+   "frames": 64,
+   "first": 1,
+   "seconds": 3,
+   "fps": 0,
+   "scale": 1.5
   },
   {
    "slot": "effect/Death",
-   "file": "effect/Death/{0}.png",
-   "frames": 30,
+   "file": "effect/Death/{0}.webp",
+   "frames": 40,
    "first": 0,
-   "seconds": 0.0,
-   "fps": 0.0,
-   "scale": 1.0
+   "seconds": 0,
+   "fps": 0,
+   "scale": 1
   }
  ]
 }
