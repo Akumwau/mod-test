@@ -357,7 +357,7 @@
    "frames": 213,
    "first": 1,
    "seconds": 0,
-   "fps": 0,
+   "fps": 60,
    "scale": 1
   },
   {
@@ -365,7 +365,7 @@
    "file": "effect/Surge/{0}.png",
    "frames": 73,
    "first": 0,
-   "seconds": 2.4,
+   "seconds": 1.2,
    "fps": 0,
    "scale": 1
   },
@@ -376,7 +376,9 @@
    "first": 1,
    "seconds": 3,
    "fps": 0,
-   "scale": 1.5
+   "scale": 1.5,
+   "fadeIn": 0.1,
+   "fadeOut": 0.3
   },
   {
    "slot": "effect/Death",
