@@ -1,0 +1,335 @@
+{
+ "format": 1,
+ "name": "Test pack",
+ "author": "",
+ "files": [
+  {
+   "slot": "background/A-1",
+   "file": "background/A-1.jpg"
+  },
+  {
+   "slot": "background/A-2",
+   "file": "background/A-2.jpg"
+  },
+  {
+   "slot": "background/A-3",
+   "file": "background/A-3.jpg"
+  },
+  {
+   "slot": "background/A-4",
+   "file": "background/A-4.jpg"
+  },
+  {
+   "slot": "background/A-5",
+   "file": "background/A-5.jpg"
+  },
+  {
+   "slot": "background/A-6",
+   "file": "background/A-6.jpg"
+  },
+  {
+   "slot": "background/A-7",
+   "file": "background/A-7.jpg"
+  },
+  {
+   "slot": "background/A-8",
+   "file": "background/A-8.jpg"
+  },
+  {
+   "slot": "background/ARENA",
+   "file": "background/ARENA.jpg"
+  },
+  {
+   "slot": "background/N-1",
+   "file": "background/N-1.jpg"
+  },
+  {
+   "slot": "background/N-2",
+   "file": "background/N-2.jpg"
+  },
+  {
+   "slot": "background/N-3",
+   "file": "background/N-3.jpg"
+  },
+  {
+   "slot": "background/N-4",
+   "file": "background/N-4.jpg"
+  },
+  {
+   "slot": "background/N-5",
+   "file": "background/N-5.jpg"
+  },
+  {
+   "slot": "background/N-6",
+   "file": "background/N-6.jpg"
+  },
+  {
+   "slot": "background/N-7",
+   "file": "background/N-7.jpg"
+  },
+  {
+   "slot": "background/N-8",
+   "file": "background/N-8.jpg"
+  },
+  {
+   "slot": "background/PVE-X",
+   "file": "background/PVE-X.jpg"
+  },
+  {
+   "slot": "background/PVP-A",
+   "file": "background/PVP-A.jpg"
+  },
+  {
+   "slot": "background/PVP-N",
+   "file": "background/PVP-N.jpg"
+  },
+  {
+   "slot": "background/PVP-X",
+   "file": "background/PVP-X.jpg"
+  },
+  {
+   "slot": "background/RIFT-1",
+   "file": "background/RIFT-1.jpg"
+  },
+  {
+   "slot": "background/RIFT-2",
+   "file": "background/RIFT-2.jpg"
+  },
+  {
+   "slot": "background/RIFT-3",
+   "file": "background/RIFT-3.jpg"
+  },
+  {
+   "slot": "corp/A",
+   "file": "corp/A.png"
+  },
+  {
+   "slot": "corp/N",
+   "file": "corp/N.png"
+  },
+  {
+   "slot": "rank/0",
+   "file": "rank/0.png"
+  },
+  {
+   "slot": "rank/1",
+   "file": "rank/1.png"
+  },
+  {
+   "slot": "rank/10",
+   "file": "rank/10.png"
+  },
+  {
+   "slot": "rank/11",
+   "file": "rank/11.png"
+  },
+  {
+   "slot": "rank/12",
+   "file": "rank/12.png"
+  },
+  {
+   "slot": "rank/2",
+   "file": "rank/2.png"
+  },
+  {
+   "slot": "rank/3",
+   "file": "rank/3.png"
+  },
+  {
+   "slot": "rank/4",
+   "file": "rank/4.png"
+  },
+  {
+   "slot": "rank/5",
+   "file": "rank/5.png"
+  },
+  {
+   "slot": "rank/6",
+   "file": "rank/6.png"
+  },
+  {
+   "slot": "rank/7",
+   "file": "rank/7.png"
+  },
+  {
+   "slot": "rank/8",
+   "file": "rank/8.png"
+  },
+  {
+   "slot": "rank/9",
+   "file": "rank/9.png"
+  },
+  {
+   "slot": "laser/pyre",
+   "file": "laser/pyre.png"
+  },
+  {
+   "slot": "laser/pyre_t2",
+   "file": "laser/pyre_t2.png"
+  },
+  {
+   "slot": "laser/siphon",
+   "file": "laser/siphon.png"
+  },
+  {
+   "slot": "laser/siphon_t2",
+   "file": "laser/siphon_t2.png"
+  },
+  {
+   "slot": "laser/x1",
+   "file": "laser/x1.png"
+  },
+  {
+   "slot": "laser/x1_t2",
+   "file": "laser/x1_t2.png"
+  },
+  {
+   "slot": "laser/x2",
+   "file": "laser/x2.png"
+  },
+  {
+   "slot": "laser/x2_t2",
+   "file": "laser/x2_t2.png"
+  },
+  {
+   "slot": "laser/x3",
+   "file": "laser/x3.png"
+  },
+  {
+   "slot": "laser/x3_t2",
+   "file": "laser/x3_t2.png"
+  },
+  {
+   "slot": "laser/x4",
+   "file": "laser/x4.png"
+  },
+  {
+   "slot": "laser/x4_t2",
+   "file": "laser/x4_t2.png"
+  },
+  {
+   "slot": "laser-modern/pyre",
+   "file": "laser-modern/pyre.png"
+  },
+  {
+   "slot": "laser-modern/pyre_t2",
+   "file": "laser-modern/pyre_t2.png"
+  },
+  {
+   "slot": "laser-modern/siphon",
+   "file": "laser-modern/siphon.png"
+  },
+  {
+   "slot": "laser-modern/siphon_t2",
+   "file": "laser-modern/siphon_t2.png"
+  },
+  {
+   "slot": "laser-modern/x1",
+   "file": "laser-modern/x1.png"
+  },
+  {
+   "slot": "laser-modern/x1_t2",
+   "file": "laser-modern/x1_t2.png"
+  },
+  {
+   "slot": "laser-modern/x2",
+   "file": "laser-modern/x2.png"
+  },
+  {
+   "slot": "laser-modern/x2_t2",
+   "file": "laser-modern/x2_t2.png"
+  },
+  {
+   "slot": "laser-modern/x3",
+   "file": "laser-modern/x3.png"
+  },
+  {
+   "slot": "laser-modern/x3_t2",
+   "file": "laser-modern/x3_t2.png"
+  },
+  {
+   "slot": "laser-modern/x4",
+   "file": "laser-modern/x4.png"
+  },
+  {
+   "slot": "laser-modern/x4_t2",
+   "file": "laser-modern/x4_t2.png"
+  },
+  {
+   "slot": "ship/AtlasBlade",
+   "file": "ship/AtlasBlade/{0}.png",
+   "frames": 36,
+   "start": 0,
+   "clockwise": false,
+   "tilt": 45,
+   "guns": [],
+   "engines": []
+  },
+  {
+   "slot": "ship/AtlasWard",
+   "file": "ship/AtlasWard/{0}.png",
+   "frames": 36,
+   "start": 0,
+   "clockwise": false,
+   "tilt": 45,
+   "guns": [],
+   "engines": []
+  },
+  {
+   "slot": "ship/IcarusLance",
+   "file": "ship/IcarusLance/{0}.png",
+   "frames": 36,
+   "start": 0,
+   "clockwise": false,
+   "tilt": 45,
+   "guns": [],
+   "engines": []
+  },
+  {
+   "slot": "ship/IcarusMantle",
+   "file": "ship/IcarusMantle/{0}.png",
+   "frames": 36,
+   "start": 0,
+   "clockwise": false,
+   "tilt": 45,
+   "guns": [],
+   "engines": []
+  },
+  {
+   "slot": "effect/Nova",
+   "file": "effect/Nova/{0}.png",
+   "frames": 40,
+   "first": 0,
+   "seconds": 0.0,
+   "fps": 0.0,
+   "scale": 1.0
+  },
+  {
+   "slot": "effect/Surge",
+   "file": "effect/Surge/{0}.png",
+   "frames": 16,
+   "first": 0,
+   "seconds": 0.0,
+   "fps": 0.0,
+   "scale": 1.0
+  },
+  {
+   "slot": "effect/Shell",
+   "file": "effect/Shell/{0}.png",
+   "frames": 40,
+   "first": 0,
+   "seconds": 0.0,
+   "fps": 0.0,
+   "scale": 1.0
+  },
+  {
+   "slot": "effect/Death",
+   "file": "effect/Death/{0}.png",
+   "frames": 30,
+   "first": 0,
+   "seconds": 0.0,
+   "fps": 0.0,
+   "scale": 1.0
+  }
+ ]
+}
