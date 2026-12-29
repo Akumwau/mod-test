@@ -233,51 +233,75 @@
   },
   {
    "slot": "laser-modern/pyre",
-   "file": "laser-modern/pyre.png"
+   "file": "laser-modern/pyre.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/pyre_t2",
-   "file": "laser-modern/pyre_t2.png"
+   "file": "laser-modern/pyre_t2.png",
+   "angle": 0,
+   "scale": 0.74
   },
   {
    "slot": "laser-modern/siphon",
-   "file": "laser-modern/siphon.png"
+   "file": "laser-modern/siphon.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/siphon_t2",
-   "file": "laser-modern/siphon_t2.png"
+   "file": "laser-modern/siphon_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x1",
-   "file": "laser-modern/x1.png"
+   "file": "laser-modern/x1.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x1_t2",
-   "file": "laser-modern/x1_t2.png"
+   "file": "laser-modern/x1_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x2",
-   "file": "laser-modern/x2.png"
+   "file": "laser-modern/x2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x2_t2",
-   "file": "laser-modern/x2_t2.png"
+   "file": "laser-modern/x2_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x3",
-   "file": "laser-modern/x3.png"
+   "file": "laser-modern/x3.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x3_t2",
-   "file": "laser-modern/x3_t2.png"
+   "file": "laser-modern/x3_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x4",
-   "file": "laser-modern/x4.png"
+   "file": "laser-modern/x4.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "laser-modern/x4_t2",
-   "file": "laser-modern/x4_t2.png"
+   "file": "laser-modern/x4_t2.png",
+   "angle": 0,
+   "scale": 1
   },
   {
    "slot": "ship/AtlasBlade",
@@ -365,7 +389,7 @@
    "file": "effect/Surge/{0}.png",
    "frames": 73,
    "first": 0,
-   "seconds": 1.2,
+   "seconds": 0.8,
    "fps": 0,
    "scale": 1
   },
@@ -377,7 +401,7 @@
    "seconds": 3,
    "fps": 0,
    "scale": 1.5,
-   "fadeIn": 0.1,
+   "fadeIn": 0.2,
    "fadeOut": 0.3
   },
   {
