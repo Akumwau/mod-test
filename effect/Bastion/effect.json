@@ -1,8 +1,8 @@
 {
-  "scale": 2,
+  "scale": 1.5,
   "seconds": 0,
   "fps": 0,
   "fadeIn": 0,
-  "fadeOut": 0,
+  "fadeOut": 0.3,
   "angle": 90
 }

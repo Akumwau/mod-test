@@ -539,10 +539,10 @@
    "first": 1,
    "seconds": 0,
    "fps": 0,
-   "scale": 2,
+   "scale": 1.5,
    "angle": 90,
    "fadeIn": 0,
-   "fadeOut": 0
+   "fadeOut": 0.3
   }
  ]
 }
