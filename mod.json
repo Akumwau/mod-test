@@ -395,22 +395,76 @@
   {
    "slot": "ship/IcarusLance",
    "file": "ship/IcarusLance/{0}.png",
-   "frames": 36,
-   "start": 0,
+   "frames": 32,
+   "start": 270,
    "clockwise": false,
    "tilt": 45,
-   "guns": [],
-   "engines": []
+   "guns": [
+    {
+     "x": 34.21,
+     "y": 11.94,
+     "z": 0
+    },
+    {
+     "x": 34.21,
+     "y": -11.94,
+     "z": 0
+    },
+    {
+     "x": -0.81,
+     "y": 20.84,
+     "z": 0
+    },
+    {
+     "x": -0.81,
+     "y": -20.84,
+     "z": 0
+    }
+   ],
+   "engines": [
+    {
+     "x": -41.29,
+     "y": -0.17,
+     "z": -0.64
+    }
+   ]
   },
   {
    "slot": "ship/IcarusMantle",
    "file": "ship/IcarusMantle/{0}.png",
-   "frames": 36,
-   "start": 0,
+   "frames": 32,
+   "start": 270,
    "clockwise": false,
    "tilt": 45,
-   "guns": [],
-   "engines": []
+   "guns": [
+    {
+     "x": 36.26,
+     "y": 9.11,
+     "z": 2.04
+    },
+    {
+     "x": 36.26,
+     "y": -9.11,
+     "z": 2.04
+    },
+    {
+     "x": -3.37,
+     "y": -24.26,
+     "z": 0
+    },
+    {
+     "x": -3.37,
+     "y": 24.26,
+     "z": 0
+    }
+   ],
+   "engines": [
+    {
+     "x": -39.66,
+     "y": -0.12,
+     "z": -0.12
+    }
+   ]
   },
   {
    "slot": "effect/Nova",
