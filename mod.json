@@ -5,99 +5,123 @@
  "files": [
   {
    "slot": "background/A-1",
-   "file": "background/A-1.jpg"
+   "file": "background/A-1.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-2",
-   "file": "background/A-2.jpg"
+   "file": "background/A-2.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-3",
-   "file": "background/A-3.jpg"
+   "file": "background/A-3.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-4",
-   "file": "background/A-4.jpg"
+   "file": "background/A-4.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-5",
-   "file": "background/A-5.jpg"
+   "file": "background/A-5.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-6",
-   "file": "background/A-6.jpg"
+   "file": "background/A-6.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-7",
-   "file": "background/A-7.jpg"
+   "file": "background/A-7.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/A-8",
-   "file": "background/A-8.jpg"
+   "file": "background/A-8.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/ARENA",
-   "file": "background/ARENA.jpg"
+   "file": "background/ARENA.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-1",
-   "file": "background/N-1.jpg"
+   "file": "background/N-1.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-2",
-   "file": "background/N-2.jpg"
+   "file": "background/N-2.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-3",
-   "file": "background/N-3.jpg"
+   "file": "background/N-3.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-4",
-   "file": "background/N-4.jpg"
+   "file": "background/N-4.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-5",
-   "file": "background/N-5.jpg"
+   "file": "background/N-5.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-6",
-   "file": "background/N-6.jpg"
+   "file": "background/N-6.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-7",
-   "file": "background/N-7.jpg"
+   "file": "background/N-7.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/N-8",
-   "file": "background/N-8.jpg"
+   "file": "background/N-8.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/PVE-X",
-   "file": "background/PVE-X.jpg"
+   "file": "background/PVE-X.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/PVP-A",
-   "file": "background/PVP-A.jpg"
+   "file": "background/PVP-A.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/PVP-N",
-   "file": "background/PVP-N.jpg"
+   "file": "background/PVP-N.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/PVP-X",
-   "file": "background/PVP-X.jpg"
+   "file": "background/PVP-X.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/RIFT-1",
-   "file": "background/RIFT-1.jpg"
+   "file": "background/RIFT-1.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/RIFT-2",
-   "file": "background/RIFT-2.jpg"
+   "file": "background/RIFT-2.jpg",
+   "parallax": 5
   },
   {
    "slot": "background/RIFT-3",
-   "file": "background/RIFT-3.jpg"
+   "file": "background/RIFT-3.jpg",
+   "parallax": 5
   },
   {
    "slot": "corp/A",
@@ -473,7 +497,8 @@
    "first": 1,
    "seconds": 0,
    "fps": 60,
-   "scale": 1
+   "scale": 1,
+   "angle": 0
   },
   {
    "slot": "effect/Surge",
@@ -482,7 +507,8 @@
    "first": 0,
    "seconds": 0.8,
    "fps": 0,
-   "scale": 1
+   "scale": 1,
+   "angle": 0
   },
   {
    "slot": "effect/Shell",
@@ -492,6 +518,7 @@
    "seconds": 3,
    "fps": 0,
    "scale": 1.5,
+   "angle": 0,
    "fadeIn": 0.2,
    "fadeOut": 0.3
   },
@@ -502,7 +529,20 @@
    "first": 0,
    "seconds": 0,
    "fps": 0,
-   "scale": 1
+   "scale": 1,
+   "angle": 0
+  },
+  {
+   "slot": "effect/Bastion",
+   "file": "effect/Bastion/{0}.png",
+   "frames": 9,
+   "first": 1,
+   "seconds": 0,
+   "fps": 0,
+   "scale": 2,
+   "angle": 90,
+   "fadeIn": 0,
+   "fadeOut": 0
   }
  ]
 }
