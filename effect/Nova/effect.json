@@ -1,5 +1,6 @@
 {
   "scale": 1,
   "seconds": 0,
-  "fps": 60
+  "fps": 60,
+  "fadeOut": 0.3
 }

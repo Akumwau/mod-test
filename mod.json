@@ -518,7 +518,8 @@
    "seconds": 0,
    "fps": 60,
    "scale": 1,
-   "angle": 0
+   "angle": 0,
+   "fadeOut": 0.3
   },
   {
    "slot": "effect/Surge",
@@ -559,7 +560,7 @@
    "first": 1,
    "seconds": 0,
    "fps": 0,
-   "scale": 1.5,
+   "scale": 2,
    "angle": 90,
    "fadeIn": 0,
    "fadeOut": 0.3
