@@ -595,6 +595,19 @@
    "fadeOut": 0.3
   },
   {
+   "slot": "effect/Lock",
+   "file": "effect/Lock/{0}.png",
+   "frames": 33,
+   "first": 1,
+   "seconds": 1.5,
+   "fps": 0,
+   "scale": 0.9,
+   "angle": 0,
+   "fadeIn": 0.3,
+   "fadeOut": 0.3,
+   "opacity": 0.7
+  },
+  {
    "slot": "sound/laser-x1",
    "file": "sound/laser-x1.wav",
    "volume": 1
