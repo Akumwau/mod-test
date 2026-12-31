@@ -1,0 +1,17 @@
+{
+  "all": { "volume": 1 },
+  "laser-x1": {},
+  "laser-x2": {},
+  "laser-x3": {},
+  "laser-x4": {},
+  "laser-pyre": {},
+  "laser-siphon": {},
+  "nova": {},
+  "surge": {},
+  "shell": {},
+  "rocket": {},
+  "explosion": {},
+  "engine": {},
+  "enter": {},
+  "lock": {}
+}

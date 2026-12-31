@@ -435,21 +435,46 @@
      "z": 0
     },
     {
-     "x": -0.81,
-     "y": 20.84,
-     "z": 0
+     "x": -0.92,
+     "y": 22.5,
+     "z": 1.2
     },
     {
-     "x": -0.81,
-     "y": -20.84,
-     "z": 0
+     "x": -0.92,
+     "y": -22.5,
+     "z": 1.2
     }
    ],
    "engines": [
     {
      "x": -41.29,
-     "y": -0.17,
-     "z": -0.64
+     "y": -0.29,
+     "z": -0.52
+    },
+    {
+     "x": -39.26,
+     "y": -34.37,
+     "z": -9.53
+    },
+    {
+     "x": -40.11,
+     "y": 37.41,
+     "z": 11.17
+    },
+    {
+     "x": -38.19,
+     "y": 36.56,
+     "z": -9.67
+    },
+    {
+     "x": -39.47,
+     "y": -34.16,
+     "z": 11.65
+    },
+    {
+     "x": -41.81,
+     "y": -0.29,
+     "z": -9.57
     }
    ]
   },
@@ -543,6 +568,76 @@
    "angle": 90,
    "fadeIn": 0,
    "fadeOut": 0.3
+  },
+  {
+   "slot": "sound/laser-x1",
+   "file": "sound/laser-x1.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/laser-x2",
+   "file": "sound/laser-x2.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/laser-x3",
+   "file": "sound/laser-x3.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/laser-x4",
+   "file": "sound/laser-x4.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/laser-pyre",
+   "file": "sound/laser-pyre.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/laser-siphon",
+   "file": "sound/laser-siphon.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/nova",
+   "file": "sound/nova.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/surge",
+   "file": "sound/surge.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/shell",
+   "file": "sound/shell.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/rocket",
+   "file": "sound/rocket.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/explosion",
+   "file": "sound/explosion.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/engine",
+   "file": "sound/engine.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/enter",
+   "file": "sound/enter.wav",
+   "volume": 1
+  },
+  {
+   "slot": "sound/lock",
+   "file": "sound/lock.wav",
+   "volume": 1
   }
  ]
 }
