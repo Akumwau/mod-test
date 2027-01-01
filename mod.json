@@ -1,6 +1,6 @@
 {
  "format": 1,
- "name": "",
+ "name": "mod-test",
  "author": "",
  "files": [
   {
@@ -577,6 +577,24 @@
    "fadeIn": 0.3,
    "fadeOut": 0.3,
    "opacity": 0.7
+  },
+  {
+   "slot": "box/Bonus",
+   "file": "box/Bonus/{0}.webp",
+   "frames": 25,
+   "first": 1,
+   "seconds": 1,
+   "fps": 0,
+   "scale": 2
+  },
+  {
+   "slot": "box/Cargo",
+   "file": "box/Cargo/{0}.webp",
+   "frames": 26,
+   "first": 1,
+   "seconds": 1,
+   "fps": 0,
+   "scale": 2
   },
   {
    "slot": "sound/laser-x1",
